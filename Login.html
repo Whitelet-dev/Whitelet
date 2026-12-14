@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — Whitelet</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Titan+One&display=swap" rel="stylesheet">
+  <style>
+    .auth-container {
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 25px;
+    }
+    .auth-card {
+      width: 100%;
+      max-width: 430px;
+      background: white;
+      border: 2px solid #eee;
+      border-radius: 22px;
+      padding: 35px;
+      box-shadow: 0 8px 30px rgba(0,0,0,.07);
+    }
+    .auth-card h2 {
+      font-family: 'Titan One', sans-serif;
+      text-align: center;
+      margin-top: 0;
+      color: #000;
+    }
+    .auth-card p {
+      text-align: center;
+      color: #555;
+    }
+    .auth-card label {
+      display: block;
+      margin: 18px 0 7px;
+      font-weight: 800;
+    }
+    .auth-card input {
+      width: 100%;
+      padding: 13px;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      font: inherit;
+      outline: none;
+    }
+    .auth-card input:focus {
+      border-color: #555;
+    }
+    .auth-card button {
+      width: 100%;
+      margin-top: 24px;
+      padding: 14px;
+      background: #000;
+      color: white;
+      border: 0;
+      border-radius: 12px;
+      font: 800 16px 'Nunito', sans-serif;
+      cursor: pointer;
+    }
+    .auth-card button:hover { background: #333; }
+    .auth-link {
+      display: block;
+      margin-top: 20px;
+      text-align: center;
+      color: #000;
+      font-weight: 800;
+    }
+    .back-link {
+      display: block;
+      text-align: center;
+      margin-top: 15px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="fall-layer" id="fall-layer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <h1>Whitelet</h1>
+  </header>
+
+  <main class="auth-container">
+    <section class="auth-card">
+      <h2>Welcome Back!</h2>
+      <p>Log in to your Whitelet account.</p>
+
+      <form id="login-form">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" placeholder="Enter your username" required>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Enter your password" required>
+
+        <button type="submit">Login</button>
+      </form>
+
+      <a class="auth-link" href="register.html">Don't have an account? Register</a>
+      <a class="back-link" href="index.html">← Back to home</a>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("login-form").addEventListener("submit", function(event) {
+      event.preventDefault();
+      alert("Login needs to be connected to your account system.");
+    });
+  </script>
+</body>
+</html>
